@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DEMO SLOT ALHACKER167 - Pragmatic Play Terlengkap</title>
+    <script async src="https://cdn.ampproject.org/v0.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Reset dan Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #0a0a2a, #000000, #1a0033);
+            color: #fff;
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+        }
+        
+        /* Animasi Bintang */
+        .stars {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+        }
+        
+        .star {
+            position: absolute;
+            background-color: #fff;
+            border-radius: 50%;
+            animation: twinkle linear infinite;
+            opacity: 0;
+        }
+        
+        @keyframes twinkle {
+            0% {
+                opacity: 0;
+                transform: scale(0.2);
+            }
+            50% {
+                opacity: 1;
+                transform: scale(1);
+            }
+            100% {
+                opacity: 0;
+                transform: scale(0.2);
+            }
+        }
+        
+        /* Container Utama */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        /* Header Styles */
+        .header {
+            text-align: center;
+            padding: 30px 0;
+            background: rgba(10, 10, 42, 0.7);
+            backdrop-filter: blur(10px);
+            border-bottom: 2px solid rgba(255, 215, 0, 0.3);
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+        
+        .title {
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+            background: linear-gradient(45deg, #ffcc00, #ff9900, #ff6600);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 0 10px rgba(255, 153, 0, 0.5);
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            color: #ccccff;
+            margin-bottom: 20px;
+        }
+        
+        .logo {
+            display: inline-block;
+            transition: transform 0.3s ease;
+            margin-top: 20px;
+        }
+        
+        .logo:hover {
+            transform: scale(1.05);
+        }
+        
+        /* Hero Slider */
+        .hero-slider {
+            position: relative;
+            margin: 30px auto;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+        }
+        
+        /* Game Section */
+        .game_section {
+            padding: 40px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 30px;
+            color: #ffcc00;
+            text-shadow: 0 0 10px rgba(255, 204, 0, 0.5);
+        }
+        
+        .game_list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+            gap: 25px;
+        }
+        
+        .game_box {
+            background: rgba(20, 20, 50, 0.7);
+            border-radius: 15px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+            position: relative;
+            border: 1px solid rgba(255, 215, 0, 0.2);
+        }
+        
+        .game_box:hover {
+            transform: translateY(-8px) scale(1.03);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+            background: rgba(30, 30, 70, 0.9);
+            border-color: rgba(255, 215, 0, 0.5);
+        }
+        
+        .game_img {
+            position: relative;
+            overflow: hidden;
+            height: 160px;
+        }
+        
+        .game_img amp-img {
+            transition: transform 0.5s ease;
+            object-fit: cover;
+            width: 100%;
+            height: 100%;
+        }
+        
+        .game_box:hover .game_img amp-img {
+            transform: scale(1.15);
+        }
+        
+        .game_name {
+            padding: 12px;
+            text-align: center;
+            font-weight: 600;
+            font-size: 14px;
+            background: rgba(0, 0, 0, 0.7);
+            color: #ffcc00;
+            min-height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 60px;
+            background: rgba(10, 10, 30, 0.8);
+            border-top: 1px solid rgba(255, 215, 0, 0.3);
+            border-radius: 15px;
+        }
+        
+        .footer p {
+            margin: 15px 0;
+            font-size: 14px;
+            color: #aaa;
+        }
+        
+        .footer-logo {
+            font-size: 2rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+            background: linear-gradient(45deg, #ffcc00, #ff9900, #ff6600);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .title {
+                font-size: 2rem;
+            }
+            
+            .game_list {
+                grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+                gap: 15px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .title {
+                font-size: 1.8rem;
+            }
+            
+            .game_list {
+                grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+                gap: 12px;
+            }
+            
+            .game_name {
+                font-size: 12px;
+                padding: 8px 5px;
+            }
+        }
+        
+        /* Efek Khusus */
+        .gold-text {
+            color: #ffcc00;
+            text-shadow: 0 0 5px rgba(255, 204, 0, 0.5);
+        }
+        
+        .shine-effect {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .shine-effect::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(to right, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.3) 50%, rgba(255, 255, 255, 0) 100%);
+            transform: rotate(30deg);
+            animation: shine 3s infinite;
+            opacity: 0;
+        }
+        
+        @keyframes shine {
+            0% {
+                opacity: 0;
+                top: -50%;
+                left: -50%;
+            }
+            10% {
+                opacity: 0.5;
+            }
+            100% {
+                opacity: 0;
+                top: 50%;
+                left: 50%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Animasi Bintang -->
+    <div class="stars" id="stars"></div>
+    
+    <div class="container">
+        <!-- Header dengan Judul -->
+        <header class="header shine-effect">
+            <h1 class="title">DEMO SLOT ALHACKER167</h1>
+            <p class="subtitle">Pragmatic Play Terlengkap dengan Grafis Memukau</p>
+            
+            <div class="logo">
+                <amp-img data-hero layout="responsive" width="445" height="102" src="https://saltypeckerbrewing.com/img/logo-maha4d.png" alt="DEMO SLOT ALHACKER167 - Pragmatic Play Terlengkap" noloading></amp-img>
+            </div>
+        </header>
+
+        <!-- Hero Image -->
+        <div class="hero-slider">
+            <amp-img data-hero src="https://saltypeckerbrewing.com/img/slider-cb-maha4d.jpg" title="DEMO SLOT ALHACKER167 - Pragmatic Play Terlengkap" layout="responsive" width="1136" height="320" alt="DEMO SLOT ALHACKER167 - Pragmatic Play Terlengkap"></amp-img>
+        </div>
+
+        <!-- Daftar Game -->
+        <section class="game_section">
+            <h2 class="section-title">Koleksi Game <span class="gold-text">Eksklusif</span></h2>
+            
+            <div class="game_list">
+                <!-- Game list items -->
+                <div class="game_box" aria-label="Candy Bonanza">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs5jjwild&lang=ID&cur=IDR&jurisdiction=99" title="Candy Bonanza">
+                            <amp-img alt="Candy Bonanza" src="https://saltypeckerbrewing.com/img/100.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Candy Bonanza</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Rise of Apollo">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs10bbbonanza&lang=ID&cur=IDR&jurisdiction=99" title="Rise of Apollo">
+                            <amp-img alt="Rise of Apollo" src="https://saltypeckerbrewing.com/img/101.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Rise of Apollo</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Mermaid Riches">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs15samurai4&lang=ID&cur=IDR&jurisdiction=99" title="Mermaid Riches">
+                            <amp-img alt="Mermaid Riches" src="https://saltypeckerbrewing.com/img/102.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Mermaid Riches</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Crypto Gold">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs15seoultrain&lang=ID&cur=IDR&jurisdiction=99" title="Crypto Gold">
+                            <amp-img alt="Crypto Gold" src="https://saltypeckerbrewing.com/img/103.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Crypto Gold</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Mask Carnival">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20aztecgates&lang=ID&cur=IDR&jurisdiction=99" title="Mask Carnival">
+                            <amp-img alt="Mask Carnival" src="https://saltypeckerbrewing.com/img/118.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Mask Carnival</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Spirited Wonders">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20bnnzdice&lang=ID&cur=IDR&jurisdiction=99" title="Spirited Wonders">
+                            <amp-img alt="Spirited Wonders" src="https://saltypeckerbrewing.com/img/119.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Spirited Wonders</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Garuda Gems">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20cbrhst&lang=ID&cur=IDR&jurisdiction=99" title="Garuda Gems">
+                            <amp-img alt="Garuda Gems" src="https://saltypeckerbrewing.com/img/122.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Garuda Gems</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Lucky Tiger">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20cjcluster&lang=ID&cur=IDR&jurisdiction=99" title="Lucky Tiger">
+                            <amp-img alt="Lucky Tiger" src="https://saltypeckerbrewing.com/img/126.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Lucky Tiger</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Wild Bounty Showdown">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20clustext&lang=ID&cur=IDR&jurisdiction=99" title="Wild Bounty Showdown">
+                            <amp-img alt="Wild Bounty Showdown" src="https://saltypeckerbrewing.com/img/135.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Wild Bounty Showdown</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Fortune Gods">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20dhcluster&lang=ID&cur=IDR&jurisdiction=99" title="Fortune Gods">
+                            <amp-img alt="Fortune Gods" src="https://saltypeckerbrewing.com/img/3.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Fortune Gods</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Piggy Gold">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20doghouse2&lang=ID&cur=IDR&jurisdiction=99" title="Piggy Gold">
+                            <amp-img alt="Piggy Gold" src="https://saltypeckerbrewing.com/img/39.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Piggy Gold</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Jungle Delight">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20drgbless&lang=ID&cur=IDR&jurisdiction=99" title="Jungle Delight">
+                            <amp-img alt="Jungle Delight" src="https://saltypeckerbrewing.com/img/40.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Jungle Delight</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Ganesha Gold">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20fruitsw&lang=ID&cur=IDR&jurisdiction=99" title="Ganesha Gold">
+                            <amp-img alt="Ganesha Gold" src="https://saltypeckerbrewing.com/img/42.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Ganesha Gold</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Medusa">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20fruitswx&lang=ID&cur=IDR&jurisdiction=99" title="Medusa">
+                            <amp-img alt="Medusa" src="https://saltypeckerbrewing.com/img/6.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Medusa</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Leprechaun's Riches">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20gatotgates&lang=ID&cur=IDR&jurisdiction=99" title="Leprechaun's Riches">
+                            <amp-img alt="Leprechaun's Riches" src="https://saltypeckerbrewing.com/img/60.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Leprechaun's Riches</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Flirting Scholars">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20gatotx&lang=ID&cur=IDR&jurisdiction=99" title="Flirting Scholars">
+                            <amp-img alt="Flirting Scholars" src="https://saltypeckerbrewing.com/img/61.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Flirting Scholars</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Gem Saviour Conquest">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20gravity&lang=ID&cur=IDR&jurisdiction=99" title="Gem Saviour Conquest">
+                            <amp-img alt="Gem Saviour Conquest" src="https://saltypeckerbrewing.com/img/62.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Gem Saviour Conquest</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Mahjong Ways">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20heartcleo&lang=ID&cur=IDR&jurisdiction=99" title="Mahjong Ways">
+                            <amp-img alt="Mahjong Ways" src="https://saltypeckerbrewing.com/img/65.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Mahjong Ways</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Shaolin Soccer">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20mkrush&lang=ID&cur=IDR&jurisdiction=99" title="Shaolin Soccer">
+                            <amp-img alt="Shaolin Soccer" src="https://saltypeckerbrewing.com/img/67.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Shaolin Soccer</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Egypt's Book of Mystery">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20mochimon&lang=ID&cur=IDR&jurisdiction=99" title="Egypt's Book of Mystery">
+                            <amp-img alt="Egypt's Book of Mystery" src="https://saltypeckerbrewing.com/img/73.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Egypt's Book of Mystery</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Mahjong Ways 2">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20ninjapower&lang=ID&cur=IDR&jurisdiction=99" title="Mahjong Ways 2">
+                            <amp-img alt="Mahjong Ways 2" src="https://saltypeckerbrewing.com/img/74.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Mahjong Ways 2</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Ganesha's Fortune">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20gatotgates&lang=ID&cur=IDR&jurisdiction=99" title="Ganesha's Fortune">
+                            <amp-img alt="Ganesha's Fortune" src="https://saltypeckerbrewing.com/img/75.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Ganesha's Fortune</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Dreams of Macau">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20olympdice&lang=ID&cur=IDR&jurisdiction=99" title="Dreams of Macau">
+                            <amp-img alt="Dreams of Macau" src="https://saltypeckerbrewing.com/img/79.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Dreams of Macau</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Phoenix Rises">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20olympgate&lang=ID&cur=IDR&jurisdiction=99" title="Phoenix Rises">
+                            <amp-img alt="Phoenix Rises" src="https://saltypeckerbreing.com/img/82.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Phoenix Rises</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Treasures of Aztec">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20olympgrace&lang=ID&cur=IDR&jurisdiction=99" title="Treasures of Aztec">
+                            <amp-img alt="Treasures of Aztec" src="https://saltypeckerbrewing.com/img/87.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Treasures of Aztec</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Lucky Neko">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20olympx&lang=ID&cur=IDR&jurisdiction=99" title="Lucky Neko">
+                            <amp-img alt="Lucky Neko" src="https://saltypeckerbrewing.com/img/89.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Lucky Neko</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Guardians of Ice & Fire">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20pbonanza&lang=ID&cur=IDR&jurisdiction=99" title="Guardians of Ice & Fire">
+                            <amp-img alt="Guardians of Ice & Fire" src="https://saltypeckerbrewing.com/img/91.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Guardians of Ice & Fire</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Thai River Wonders">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20procount&lang=ID&cur=IDR&jurisdiction=99" title="Thai River Wonders">
+                            <amp-img alt="Thai River Wonders" src="https://saltypeckerbrewing.com/img/92.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Thai River Wonders</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Opera Dynasty">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20rujakbnz&lang=ID&cur=IDR&jurisdiction=99" title="Opera Dynasty">
+                            <amp-img alt="Opera Dynasty" src="https://saltypeckerbrewing.com/img/93.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Opera Dynasty</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Fortune Ox">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20sbxmas&lang=ID&cur=IDR&jurisdiction=99" title="Fortune Ox">
+                            <amp-img alt="Fortune Ox" src="https://saltypeckerbrewing.com/img/98.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Fortune Ox</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Rise of Samurai IV">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs15samurai4&lang=ID&cur=IDR&jurisdiction=99" title="Rise of Samurai IV">
+                            <amp-img alt="Rise of Samurai IV" src="https://saltypeckerbrewing.com/img/vs15samurai4.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Rise of Samurai IV</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Train to Seoul">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs15seoultrain&lang=ID&cur=IDR&jurisdiction=99" title="Train to Seoul">
+                            <amp-img alt="Train to Seoul" src="https://saltypeckerbrewing.com/img/vs15seoultrain.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Train to Seoul</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Gates of Aztec">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20aztecgates&lang=ID&cur=IDR&jurisdiction=99" title="Gates of Aztec">
+                            <amp-img alt="Gates of Aztec" src="https://saltypeckerbrewing.com/img/vs20aztecgates.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Gates of Aztec</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Sweet Bonanza Dice">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20bnnzdice&lang=ID&cur=IDR&jurisdiction=99" title="Sweet Bonanza Dice">
+                            <amp-img alt="Sweet Bonanza Dice" src="https://saltypeckerbrewing.com/img/vs20bnnzdice.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Sweet Bonanza Dice</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Cyber Heist">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20cbrhst&lang=ID&cur=IDR&jurisdiction=99" title="Cyber Heist">
+                            <amp-img alt="Cyber Heist" src="https://saltypeckerbrewing.com/img/vs20cbrhst.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Cyber Heist</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Candy Jar Clusters">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20cjcluster&lang=ID&cur=IDR&jurisdiction=99" title="Candy Jar Clusters">
+                            <amp-img alt="Candy Jar Clusters" src="https://saltypeckerbrewing.com/img/vs20cjcluster.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Candy Jar Clusters</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Gears of Horus">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20clustext&lang=ID&cur=IDR&jurisdiction=99" title="Gears of Horus">
+                            <amp-img alt="Gears of Horus" src="https://saltypeckerbrewing.com/img/vs20clustext.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Gears of Horus</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Twilight Princess">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20dhcluster&lang=ID&cur=IDR&jurisdiction=99" title="Twilight Princess">
+                            <amp-img alt="Twilight Princess" src="https://saltypeckerbrewing.com/img/vs20dhcluster.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Twilight Princess</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="The Dog House Dog or Alive">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20doghouse2&lang=ID&cur=IDR&jurisdiction=99" title="The Dog House Dog or Alive">
+                            <amp-img alt="The Dog House Dog or Alive" src="https://saltypeckerbrewing.com/img/vs20doghouse2.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">The Dog House Dog or Alive</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Dragon Hero">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20drgbless&lang=ID&cur=IDR&jurisdiction=99" title="Dragon Hero">
+                            <amp-img alt="Dragon Hero" src="https://saltypeckerbrewing.com/img/vs20drgbless.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Dragon Hero</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Sweet Bonanza">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20fruitsw&lang=ID&cur=IDR&jurisdiction=99" title="Sweet Bonanza">
+                            <amp-img alt="Sweet Bonanza" src="https://saltypeckerbrewing.com/img/vs20fruitsw.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Sweet Bonanza</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Sweet Bonanza 1000">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20fruitswx&lang=ID&cur=IDR&jurisdiction=99" title="Sweet Bonanza 1000">
+                            <amp-img alt="Sweet Bonanza 1000" src="https://saltypeckerbrewing.com/img/vs20fruitswx.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Sweet Bonanza 1000</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Gates of Gatotkaca">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20gatotgates&lang=ID&cur=IDR&jurisdiction=99" title="Gates of Gatotkaca">
+                            <amp-img alt="Gates of Gatotkaca" src="https://saltypeckerbrewing.com/img/vs20gatotgates.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Gates of Gatotkaca</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Gates of Gatotkaca 1000">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20gatotx&lang=ID&cur=IDR&jurisdiction=99" title="Gates of Gatotkaca 1000">
+                            <amp-img alt="Gates of Gatotkaca 1000" src="https://saltypeckerbrewing.com/img/vs20gatotx.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Gates of Gatotkaca 1000</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Gravity Bonanza">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20gravity&lang=ID&cur=IDR&jurisdiction=99" title="Gravity Bonanza">
+                            <amp-img alt="Gravity Bonanza" src="https://saltypeckerbrewing.com/img/vs20gravity.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Gravity Bonanza</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Heart of Cleopatra">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20heartcleo&lang=ID&cur=IDR&jurisdiction=99" title="Heart of Cleopatra">
+                            <amp-img alt="Heart of Cleopatra" src="https://saltypeckerbrewing.com/img/vs20heartcleo.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Heart of Cleopatra</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Monkey King Rush">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20mkrush&lang=ID&cur=IDR&jurisdiction=99" title="Monkey King Rush">
+                            <amp-img alt="Monkey King Rush" src="https://saltypeckerbrewing.com/img/vs20mkrush.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Monkey King Rush</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Mochimon">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20mochimon&lang=ID&cur=IDR&jurisdiction=99" title="Mochimon">
+                            <amp-img alt="Mochimon" src="https://saltypeckerbrewing.com/img/vs20mochimon.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Mochimon</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Power of Ninja">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20ninjapower&lang=ID&cur=IDR&jurisdiction=99" title="Power of Ninja">
+                            <amp-img alt="Power of Ninja" src="https://saltypeckerbrewing.com/img/vs20ninjapower.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Power of Ninja</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Starlight Christmas">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20schristmas&lang=ID&cur=IDR&jurisdiction=99" title="Starlight Christmas">
+                            <amp-img alt="Starlight Christmas" src="https://saltypeckerbrewing.com/img/vs20schristmas.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Starlight Christmas</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Gates of Olympus Dice">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20olympdice&lang=ID&cur=IDR&jurisdiction=99" title="Gates of Olympus Dice">
+                            <amp-img alt="Gates of Olympus Dice" src="https://saltypeckerbrewing.com/img/vs20olympdice.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Gates of Olympus Dice</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Gates of Olympus">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20olympgate&lang=ID&cur=IDR&jurisdiction=99" title="Gates of Olympus">
+                            <amp-img alt="Gates of Olympus" src="https://saltypeckerbrewing.com/img/vs20olympgate.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Gates of Olympus</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Grace of Ebisu">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20olympgrace&lang=ID&cur=IDR&jurisdiction=99" title="Grace of Ebisu">
+                            <amp-img alt="Grace of Ebisu" src="https://saltypeckerbrewing.com/img/vs20olympgrace.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Grace of Ebisu</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Gates of Olympus 1000">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20olympx&lang=ID&cur=IDR&jurisdiction=99" title="Gates of Olympus 1000">
+                            <amp-img alt="Gates of Olympus 1000" src="https://saltypeckerbrewing.com/img/vs20olympx.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Gates of Olympus 1000</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Pyramid Bonanza">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20pbonanza&lang=ID&cur=IDR&jurisdiction=99" title="Pyramid Bonanza">
+                            <amp-img alt="Pyramid Bonanza" src="https://saltypeckerbrewing.com/img/vs20pbonanza.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Pyramid Bonanza</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Wisdom of Athena">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20procount&lang=ID&cur=IDR&jurisdiction=99" title="Wisdom of Athena">
+                            <amp-img alt="Wisdom of Athena" src="https://saltypeckerbrewing.com/img/vs20procount.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Wisdom of Athena</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Rujak Bonanza">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20rujakbnz&lang=ID&cur=IDR&jurisdiction=99" title="Rujak Bonanza">
+                            <amp-img alt="Rujak Bonanza" src="https://saltypeckerbrewing.com/img/vs20rujakbnz.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Rujak Bonanza</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Rujak Bonanza">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20rujakbnz&lang=ID&cur=IDR&jurisdiction=99" title="Rujak Bonanza">
+                            <amp-img alt="Rujak Bonanza" src="https://saltypeckerbrewing.com/img/vs20rujakbnz.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Rujak Bonanza</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Sweet Bonanza Xmas">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20sbxmas&lang=ID&cur=IDR&jurisdiction=99" title="Sweet Bonanza Xmas">
+                            <amp-img alt="Sweet Bonanza Xmas" src="https://saltypeckerbrewing.com/img/vs20starlightx.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Sweet Bonanza Xmas</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="game_box" aria-label="Sweet Bonanza Xmas">
+                    <div class="game_img">
+                        <a rel="nofollow" target="_blank" href="https://d3pvfi6m7bxu71.cloudfront.net/gs2c/openGame.do?extGame=1&gameSymbol=vs20sbxmas&lang=ID&cur=IDR&jurisdiction=99" title="Sweet Bonanza Xmas">
+                            <amp-img alt="Sweet Bonanza Xmas" src="https://saltypeckerbrewing.com/img/vs20sugarrushx.webp" layout="responsive" width="156" height="156"></amp-img>
+                            <div class="game_name">Sweet Bonanza Xmas</div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-logo">DEMO SLOT ALHACKER167</div>
+            <p>© 2023 DEMO SLOT ALHACKER167 - Semua Hak Dilindungi</p>
+            <p>Hanya untuk tujuan hiburan. Judi dapat menyebabkan ketagihan. Bermainlah dengan bertanggung jawab.</p>
+        </footer>
+    </div>
+
+    <!-- JavaScript untuk Animasi Bintang -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const starsContainer = document.getElementById('stars');
+            
+            function createStar() {
+                const star = document.createElement('div');
+                star.classList.add('star');
+                
+                // Ukuran acak
+                const size = Math.random() * 3;
+                
+                // Posisi acak
+                const posX = Math.random() * window.innerWidth;
+                const posY = Math.random() * window.innerHeight;
+                
+                // Warna acak
+                const colors = ['#ffffff', '#ffff00', '#00ffff', '#ffcc00'];
+                const randomColor = colors[Math.floor(Math.random() * colors.length)];
+                
+                star.style.width = `${size}px`;
+                star.style.height = `${size}px`;
+                star.style.left = `${posX}px`;
+                star.style.top = `${posY}px`;
+                star.style.backgroundColor = randomColor;
+                star.style.boxShadow = `0 0 ${size*2}px ${size/2}px ${randomColor}`;
+                
+                // Durasi dan delay acak
+                const duration = 2 + Math.random() * 5;
+                const delay = Math.random() * 5;
+                
+                star.style.animation = `twinkle ${duration}s linear ${delay}s infinite`;
+                
+                starsContainer.appendChild(star);
+                
+                // Hapus bintang setelah selesai (untuk mencegah overload)
+                setTimeout(() => {
+                    star.remove();
+                }, (duration + delay) * 1000);
+            }
+            
+            // Buat bintang secara berkala
+            setInterval(createStar, 100);
+            
+            // Buat beberapa bintang awal
+            for (let i = 0; i < 100; i++) {
+                createStar();
+            }
+        });
+    </script>
+</body>
+</html>
